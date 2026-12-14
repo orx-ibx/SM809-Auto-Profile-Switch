@@ -65,6 +65,8 @@ The resulting executable is `target/x86_64-pc-windows-msvc/release/sm809-auto-pr
 
 Related Holtek and PCYes Argus research helped identify the framing and profile commands that were subsequently verified on the wired SM809. The Rust implementation uses the SM809’s own hardware test results. See [research credits](docs/research.md) for the references.
 
+OpenAI Codex contributed to the implementation, testing, and release preparation.
+
 ## License
 
 The project’s original work is released under [The Unlicense](UNLICENSE). Third-party code and bundled fonts retain their original licenses. [Third-party notices](THIRD-PARTY-NOTICES.txt)
