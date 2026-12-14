@@ -1,0 +1,25 @@
+# Portable defaults. Save as settings.toml next to the executable to use this file.
+# Exit and relaunch after editing by hand.
+automation = true
+default_profile = 1
+debounce_ms = 250
+hotkey = "Ctrl+Shift+O"
+minimize_to_tray = true
+close_to_tray = true
+start_with_windows = false
+start_minimized = false
+show_profile_notifications = true
+notification_duration_ms = 1000
+notification_style = "minimal"
+notification_message_1 = "sm809 p1"
+notification_message_2 = "sm809 p2"
+verbose = false
+auto_scroll = true
+rules = []
+
+# To add a rule, remove the rules = [] line and uncomment this example.
+# [[rules]]
+# name = "Minecraft"
+# executable = "javaw.exe"
+# title = "Minecraft"
+# enabled = true
