@@ -1,6 +1,6 @@
 # SM809 Auto-Profile Switch
 
-A portable Windows utility that switches between the two onboard profiles of the wired Solakaka SM809 based on the window you’re using.
+A lightweight Windows utility for the Solakaka SM809 that automatically switches between your mouse's two onboard profiles based on the active window. Built with Rust and egui.
 
 <p>
   <img src="assets/screenshots/general.png" alt="General tab showing the connected mouse and profile controls" width="48%">
